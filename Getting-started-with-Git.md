@@ -48,6 +48,7 @@ if you use the '.' instead of replacing [file] with name of file example **git a
 the '.' adds all files
 
 **git commit -m "[descriptive message]"**  
+**git commit -m "Title" -m "Description .........."**  
 Records file snapshots permanently in version history
 #### GUI(Yes the GUI does a lot of this stuff for you):  
 [Link](https://help.github.com/desktop/guides/contributing/committing-and-reviewing-changes-to-your-project/)
