@@ -14,7 +14,7 @@ Git is a software that allows you to keep track of changes made to a project ove
 * [Youtube channel](http://www.youtube.com/GitHubGuides)
 
 # Useful Cheat Sheets:
-* [offical github cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [offical github cheat sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 * [unoffical cheat sheet](http://www.git-tower.com/blog/git-cheat-sheet/)
 
 # Quick commands you will use:   
