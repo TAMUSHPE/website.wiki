@@ -1,6 +1,7 @@
 Git is a software that allows you to keep track of changes made to a project over time. Git works by recording the changes you make to a project, storing those changes, then allowing you to reference them as needed.
 
 # Following resources are really good for getting started with git or github.com
+* [Github Windows GUI](https://desktop.github.com/)
 * [Github getting started](https://guides.github.com/activities/hello-world/)
 * [Code Academy Tutorial](https://www.codecademy.com/learn/learn-git)
 * [codeSchool Tutorial](https://www.codeschool.com/courses/try-git)
