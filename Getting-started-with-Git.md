@@ -64,4 +64,5 @@ and password
 [Link](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-desktop/)  
 This is represented as the Sync stage in the GUI
 
-
+### Possible other flow
+[![https://gyazo.com/e4173a8ee170cc6935e2139351e3c468](https://i.gyazo.com/e4173a8ee170cc6935e2139351e3c468.png)](https://gyazo.com/e4173a8ee170cc6935e2139351e3c468)
